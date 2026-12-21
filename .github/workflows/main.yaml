@@ -43,7 +43,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7.0.1
 
       - name: Deploy application
-        uses: nais/deploy/actions/deploy@92b98b553310e3c9b581006f6c5fa969efd3d3e0 # ratchet:nais/deploy/actions/deploy@v2
+        uses: nais/deploy/actions/deploy@c9daf8cb60fe658773964ad6d548d92d441705c7 # ratchet:nais/deploy/actions/deploy@v2
         env:
           CLUSTER: dev-gcp
           RESOURCE: .nais/application-config-dev.yaml
@@ -61,7 +61,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7.0.1
 
       - name: Deploy application
-        uses: nais/deploy/actions/deploy@92b98b553310e3c9b581006f6c5fa969efd3d3e0 # ratchet:nais/deploy/actions/deploy@v2
+        uses: nais/deploy/actions/deploy@c9daf8cb60fe658773964ad6d548d92d441705c7 # ratchet:nais/deploy/actions/deploy@v2
         env:
           CLUSTER: prod-gcp
           RESOURCE: .nais/application-config-prod.yaml
@@ -76,7 +76,7 @@ jobs:
       contents: write
     steps:
       - name: Create release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # ratchet:softprops/action-gh-release@v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # ratchet:softprops/action-gh-release@v3.0.6
         with:
           name: Release to prod
           target_commitish: main
